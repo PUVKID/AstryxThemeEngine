@@ -1,8 +1,7 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="assets/ky/mark.svg" alt="" width="54"/></p>
-<p align="center"><a href="README.md">한국어</a> &nbsp; · &nbsp; <a href="en/README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=AstryxThemeEngine"><strong>웹에서 보기 ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ky/mark-static.svg"><img src="assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<p><a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=AstryxThemeEngine">웹에서 보기 ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -25,8 +24,6 @@
 | **[LEVEL 4 - Advanced](docs/읽기안내/레벨4.md)** | 파싱·색상 계산·출력을 확장하는 분 |
 | **[LEVEL 5 - Expert](docs/읽기안내/레벨5.md)** | 재현 조건과 검증 범위를 검토하는 분 |
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 실제 기능
 
 | 출력 | 담는 내용 | 연결할 곳 |
@@ -38,8 +35,6 @@
 
 필수 형식·모드를 받고 선택한 6가지 색상을 보존합니다. 색상을 생략하면 모드별 기본 팔레트를 사용합니다. 같은 소스가 라이트·다크를 각각 생성하며, 앱의 테마 전환이나 선택 저장은 각 앱이 맡습니다.
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 차수
 
 | 차수 | 핵심 변경 | 자료 |
@@ -47,8 +42,6 @@
 | **1차** | Rust 테마 생성·입력 거부·공식 패키지 버전 고정 | [폴더](1차/) · [상세](1차/상세.md) · [전체 비교](1차/전체비교.md) |
 
 확인된 차수는 1차뿐이며 별도의 최종 납품본은 없습니다. 최초 공개이므로 이전 커밋과의 비교 대신 공개 파일의 전체 추가 내용을 연결합니다.
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 빌드와 호출
 
@@ -62,8 +55,6 @@ python -B -X utf8 ./검사.py
 ```
 
 `검사.py`는 Windows 실행 파일 위치를 사용합니다. 다른 OS에서 Rust 자체를 빌드할 수 있는지와 출력물의 실제 플랫폼 동작은 이번 확인 범위에 없습니다. 출력 리다이렉션을 쓸 때는 호출 셸의 UTF-8 저장 설정을 확인합니다. `npm ci --ignore-scripts`는 공식 Astryx 패키지 재현용 선택 단계이며 Rust 빌드에는 필요하지 않습니다.
-
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## 검증과 한계
 
@@ -86,19 +77,15 @@ QSS 입력·버튼의 최소 높이42px에 테두리가 더해지며 JSON의 공
 
 모든 사용자 팔레트의 접근성 대비도 자동 보장하지 않습니다.
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 출처와 권리
 
 공식 자료는 [meta/astryx](https://github.com/meta/astryx)와 [core 안내](https://github.com/meta/astryx/blob/main/packages/core/README.md)입니다. `package-lock.json`은 core/theme-neutral/CLI 0.7.17, React/ReactDOM 19.2.0, StyleX 0.19.0을 고정합니다. 공식 코드의 [MIT 고지](vendor/Astryx-MIT-LICENSE.txt)를 보존했습니다. 이 고지는 자체 Rust 코드에 새 라이선스를 부여한다는 뜻이 아닙니다. 자체 코드에는 별도 라이선스를 선언하지 않았습니다.
 
 논문 원고가 없는 소프트웨어 도구입니다. 공개 파일 목록·사소한 차이는 [변경 기록](docs/변경기록.md)과 전체 비교에서 확인할 수 있습니다.
 
-<img src="assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## 공개 빌드 재현 확인 상태
 
-**공개 빌드 스크립트의 최초 release 시도는 300초 안에 완료되지 않아 해당 명령만 종료했고 당시 test 분기는 도달하지 않았습니다.**
+공개 빌드 스크립트의 최초 release 시도는 300초 안에 완료되지 않아 해당 명령만 종료했고 당시 test 분기는 도달하지 않았습니다.
 
 이 실패 기록은 보존합니다. 2026-11-26 지원되는 MSVC·Windows SDK 개발자 환경에서 프로세스 작업 수를 제한한 후 같은 공개 스크립트의 release와 test 두 분기를 실제 호출해 모두 종료0, 단위검사 6개 통과를 확인했습니다.
 

@@ -1,8 +1,7 @@
 <!-- ky-reader:start -->
-<p align="center"><img src="../assets/ky/mark.svg" alt="" width="54"/></p>
-<p align="center"><a href="../README.md">한국어</a> &nbsp; · &nbsp; <a href="README.md">English</a> &nbsp; · &nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=AstryxThemeEngine"><strong>Open explorer ↗</strong></a></p>
-<p align="center"><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../assets/ky/l1.svg" alt="Level 1 · Beginner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../assets/ky/l2.svg" alt="Level 2 · Explorer" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../assets/ky/l3.svg" alt="Level 3 · Practitioner" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../assets/ky/l4.svg" alt="Level 4 · Advanced" width="16%"/></a> <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../assets/ky/l5.svg" alt="Level 5 · Expert" width="16%"/></a></p>
-<p align="center"><img src="../assets/ky/rule.svg" alt="" width="560"/></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="../assets/ky/mark-static.svg"><img src="../assets/ky/mark.svg" width="34" alt="" /></picture></p>
+<p><a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=AstryxThemeEngine">Open explorer ↗</a></p>
+<p><a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md">LEVEL 1 · Beginner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md">LEVEL 2 · Explorer</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md">LEVEL 3 · Practitioner</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md">LEVEL 4 · Advanced</a> &nbsp;·&nbsp; <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md">LEVEL 5 · Expert</a></p>
 <!-- ky-reader:end -->
 
 <div align="center">
@@ -25,8 +24,6 @@ A Rust generator that preserves project colors across four UI theme formats
 | **[LEVEL 4 - Advanced](docs/읽기안내/레벨4.md)** | Parser, color math and extension boundaries |
 | **[LEVEL 5 - Expert](docs/읽기안내/레벨5.md)** | Reproduction and evidence review |
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Functions
 
 | Output | Contents | Consumer |
@@ -40,8 +37,6 @@ Format and mode are required. Six optional colors retain the supplied palette; o
 
 Light/dark output is generated separately. Applications implement switching and preference persistence.
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Revisions
 
 | Revision | Change | Material |
@@ -50,11 +45,9 @@ Light/dark output is generated separately. Applications implement switching and 
 
 Only revision 1 exists. There is no separate final delivery. As the first public version, all files are additions rather than changes from an earlier commit.
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Build and call
 
-**Prepare Rust stable with the MSVC toolchain, Visual Studio C++ build tools and a Windows SDK.**
+Prepare Rust stable with the MSVC toolchain, Visual Studio C++ build tools and a Windows SDK.
 
 Run in a developer PowerShell that already provides the compiler, linker and SDK. Cargo.toml uses edition2024; the checked compiler was Rust1.100.0.
 
@@ -68,8 +61,6 @@ python -B -X utf8 ./검사.py
 ```
 
 Run these commands at the repository root. `검사.py` uses the Windows executable path. Builds on other operating systems and their native UI behavior have not been checked. When redirecting stdout, explicitly use UTF-8 in the calling shell. Optional `npm ci --ignore-scripts` reproduces the official Astryx packages; it is not required for the Rust build.
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Evidence and limits
 
@@ -102,13 +93,9 @@ Saving stdout to a file is the caller's action. **Performance improvement has no
 
 Arbitrary user palettes are not guaranteed to meet all contrast requirements.
 
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
-
 ## Sources and rights
 
 Official sources are [meta/astryx](https://github.com/meta/astryx) and its [core guide](https://github.com/meta/astryx/blob/main/packages/core/README.md). The npm lock pins core/theme-neutral/CLI 0.7.17, React/ReactDOM 19.2.0 and StyleX 0.19.0. The [upstream MIT notice](../vendor/Astryx-MIT-LICENSE.txt) is preserved without assigning a new license to the project's own Rust code. No separate license for that code is declared. There is no paper manuscript. [Change log](docs/변경기록.md) and the full comparison record the public additions.
-
-<img src="../assets/ky/section.svg" width="46" height="5" alt=""/>
 
 ## Public build verification status
 
@@ -121,4 +108,3 @@ On 2026-11-26, both release and test branches of the same public script exited 0
 The newly built release executable also passed all eight valid-output and five invalid-input CLI checks.
 
 The earlier delay remains unexplained. This is not evidence of a speed improvement or validation of arbitrary Windows environments.
-
