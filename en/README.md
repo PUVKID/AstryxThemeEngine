@@ -1,6 +1,14 @@
 <!-- ky-reader:start -->
 <p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=AstryxThemeEngine"><img alt="PUVKID" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/logo.svg" width="38" /></a></p>
 <h1 id="project-title">Astryx Theme Engine</h1>
+
+<!-- portfolio-doc-nav:start -->
+
+[한국어](../README.md) · [English](README.md) · [View portfolio ↗](https://puvkid.github.io/PUVKID/?lang=en#project=AstryxThemeEngine&view=doc)
+
+**Reading levels** · [1 Beginner](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [2 Explorer](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [3 Practitioner](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [4 Advanced](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [5 Expert](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
+
+<!-- portfolio-doc-nav:end -->
 <p>Manage shared interface colors and design tokens in Rust.</p>
 <p><a href="https://puvkid.github.io/PUVKID/?lang=en#project=AstryxThemeEngine">Open portfolio ↗</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=AstryxThemeEngine&amp;view=rounds">Revisions</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=en#project=AstryxThemeEngine&amp;view=docs">Documents</a> &nbsp;·&nbsp; <a href="../README.md">한국어</a> &nbsp;·&nbsp; <a href="README.md">English</a></p>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/AstryxThemeEngine-dark.svg" /><img alt="HEX color inputs → Transform colors in Rust → Shared design tokens → Export UI resources" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/AstryxThemeEngine-light.svg" width="540" /></picture></p>
@@ -10,7 +18,7 @@
 
 <div align="center">
 
-# Astryx Theme Engine
+<a name="astryx-theme-engine-1"></a>
 
 A Rust generator that preserves project colors across four UI theme formats
 

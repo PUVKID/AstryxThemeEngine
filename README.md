@@ -1,6 +1,14 @@
 <!-- ky-reader:start -->
 <p><a href="https://puvkid.github.io/PUVKID/?lang=ko#project=AstryxThemeEngine"><img alt="PUVKID" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/logo.svg" width="38" /></a></p>
 <h1 id="project-title">Astryx 테마 엔진</h1>
+
+<!-- portfolio-doc-nav:start -->
+
+[한국어](README.md) · [English](en/README.md) · [포트폴리오에서 보기 ↗](https://puvkid.github.io/PUVKID/?lang=ko#project=AstryxThemeEngine&view=doc)
+
+**읽기 수준** · [1 입문](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) · [2 초급](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) · [3 중급](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) · [4 고급](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) · [5 전문가](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md)
+
+<!-- portfolio-doc-nav:end -->
 <p>화면에서 함께 쓰는 색상과 스타일 값을 Rust로 관리합니다.</p>
 <p><a href="https://puvkid.github.io/PUVKID/?lang=ko#project=AstryxThemeEngine">포트폴리오에서 보기 ↗</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=AstryxThemeEngine&amp;view=rounds">전체 차수</a> &nbsp;·&nbsp; <a href="https://puvkid.github.io/PUVKID/?lang=ko#project=AstryxThemeEngine&amp;view=docs">문서</a> &nbsp;·&nbsp; <a href="README.md">한국어</a> &nbsp;·&nbsp; <a href="en/README.md">English</a></p>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/AstryxThemeEngine-dark.svg" /><img alt="HEX 색상 입력 → Rust로 색상 변환 → 공통 디자인 토큰 → 웹·앱 리소스 출력" src="https://raw.githubusercontent.com/PUVKID/PUVKID/main/assets/pages-style/v1/AstryxThemeEngine-light.svg" width="540" /></picture></p>
@@ -10,7 +18,7 @@
 
 <div align="center">
 
-# Astryx 공통 테마 엔진
+## Astryx 공통 테마 엔진
 
 프로젝트 색상을 보존하며 네 가지 화면용 테마를 생성하는 Rust 도구
 
