@@ -24,7 +24,7 @@ A Rust generator that preserves project colors across four UI theme formats
 
 ![Palette-to-output flow](../assets/소개.svg)
 
-[한국어](../README.md) · [Code](../src/main.rs) · [Revision1](1차/상세.md) · [All revisions](docs/전체차수.md)
+[한국어](../README.md) · [Code](../src/main.rs) · [Revision 1](1차/상세.md) · [All revisions](docs/전체차수.md)
 
 </div>
 
@@ -42,7 +42,7 @@ A Rust generator that preserves project colors across four UI theme formats
 | :---: | :--- | :--- |
 | **CSS** | Color, font, spacing, radius tokens and mode selectors | Existing web styles, after the official theme where used |
 | **QSS** | Qt controls, tables, menus, dialogs and interaction states | Qt application stylesheet |
-| **JSON** | Mode, six colors, control44, radius10/16, spacing4, font weight700 | A platform-specific theme adapter |
+| **JSON** | Mode, six colors, control height 44, radii 10 and 16, spacing 4, and font weight 700 | A platform-specific theme adapter |
 | **Android XML** | Six named color resources | Android build resources |
 
 Format and mode are required. Six optional colors retain the supplied palette; omitted fields use mode defaults.
@@ -53,7 +53,7 @@ Light/dark output is generated separately. Applications implement switching and 
 
 | Revision | Change | Material |
 | :---: | :--- | :--- |
-| **1차** | Rust theme generation, strict input rejection and pinned official packages | [Folder](1차/) · [Details](1차/상세.md) · [Full comparison](../1차/전체비교.md) |
+| **Revision 1** | Rust theme generation, strict input rejection and pinned official packages | [Folder](1차/) · [Details](1차/상세.md) · [Comparison guide](1차/전체비교.md) |
 
 Only revision 1 exists. There is no separate final delivery. As the first public version, all files are additions rather than changes from an earlier commit.
 
@@ -61,7 +61,7 @@ Only revision 1 exists. There is no separate final delivery. As the first public
 
 Prepare Rust stable with the MSVC toolchain, Visual Studio C++ build tools and a Windows SDK.
 
-Run in a developer PowerShell that already provides the compiler, linker and SDK. Cargo.toml uses edition2024; the checked compiler was Rust1.100.0.
+Run in a developer PowerShell that already provides the compiler, linker and SDK. Cargo.toml uses edition 2024; the checked compiler was Rust 1.100.0.
 
 The Rust program has no external crate dependencies. The public script resolves cargo from the current shell instead of a machine-specific directory.
 
@@ -78,8 +78,8 @@ Run these commands at the repository root. `검사.py` uses the Windows executab
 
 | Evidence | Checked scope | Interpretation |
 | :--- | :--- | :--- |
-| **Six Rust unit tests** | Colors, arguments, 4formats/2modes, luminance, blending | Existing same-source evidence is reused |
-| **Actual CLI: eight valid, five rejected** | 4formats/2modes, palette preservation, UTF-8, invalid input | Existing execution evidence is reused |
+| **Six Rust unit tests** | Colors, arguments, four formats and two modes, luminance, blending | Existing same-source evidence is reused |
+| **Actual CLI: eight valid, five rejected** | four formats and two modes, palette preservation, UTF-8, invalid input | Existing execution evidence is reused |
 | **Independent direct checks** | Four formats, six colors, seven QSS state selectors, two extra rejected inputs | Actual calls by a separate reviewer |
 | **Official CLI doctor** | Ten passes, two warnings, zero failures | Standalone tool has no web CSS/ThemeProvider connection |
 
@@ -110,6 +110,8 @@ Arbitrary user palettes are not guaranteed to meet all contrast requirements.
 Official sources are [meta/astryx](https://github.com/meta/astryx) and its [core guide](https://github.com/meta/astryx/blob/main/packages/core/README.md). The npm lock pins core/theme-neutral/CLI 0.7.17, React/ReactDOM 19.2.0 and StyleX 0.19.0. The [upstream MIT notice](../vendor/Astryx-MIT-LICENSE.txt) is preserved without assigning a new license to the project's own Rust code. No separate license for that code is declared. There is no paper manuscript. [Change log](docs/변경기록.md) and the full comparison record the public additions.
 
 ## Public build verification status
+
+The current public Rust source was built and checked offline under WSL Linux with Rust 1.85.1. All six unit tests, eight valid CLI output cases and five invalid argument cases passed. These results cover the Linux command-line tool. The Windows build script has the separate MSVC evidence below.
 
 At the first attempt, the public path-independent script did not finish release within 300 seconds; only that command was terminated, and its test branch was not reached.
 
