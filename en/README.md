@@ -72,7 +72,7 @@ python -B -X utf8 ./검사.py
 ./target/release/astryx-theme.exe --format css --mode light --accent '#4168D6'
 ```
 
-Run these commands at the repository root. The default path in `검사.py` is for the Windows executable. The public Rust source was also built and its command-line output checked separately under WSL Linux. These checks do not cover UI integration or application behavior on individual platforms. When redirecting stdout, explicitly use UTF-8 in the calling shell. Optional `npm ci --ignore-scripts` reproduces the official Astryx packages; it is not required for the Rust build.
+Run these commands at the repository root. The default path in `검사.py` is for the Windows executable. The public Rust source was also built and its command-line output checked separately under WSL Linux. The Windows build script was verified separately in a prepared MSVC and Windows SDK environment. Neither Rust CLI check covers UI integration or application behavior on individual platforms. When redirecting stdout, explicitly use UTF-8 in the calling shell. Optional `npm ci --ignore-scripts` reproduces the official Astryx packages; it is not required for the Rust build.
 
 ## Evidence and limits
 
@@ -81,7 +81,7 @@ Run these commands at the repository root. The default path in `검사.py` is fo
 | **Six Rust unit tests** | Colors, arguments, four formats and two modes, luminance, blending | Existing same-source evidence is reused |
 | **Actual CLI: eight valid, five rejected** | four formats and two modes, palette preservation, UTF-8, invalid input | Existing execution evidence is reused |
 | **Independent direct checks** | Four formats, six colors, seven QSS state selectors, two extra rejected inputs | Actual calls by a separate reviewer |
-| **Official Astryx npm CLI doctor** | Ten passes, two warnings, zero failures | Warnings concern web CSS and ThemeProvider integration. See the entries above for this repository’s Rust CLI checks. |
+| **Official Astryx npm CLI doctor** | Ten passes, two warnings, zero failures | This separate npm configuration check flagged web CSS and ThemeProvider integration. It did not test runtime UI behavior. |
 
 This program does not draw an application screen and is not the official Astryx React component library.
 
