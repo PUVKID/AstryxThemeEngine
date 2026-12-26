@@ -42,12 +42,12 @@ A Rust generator that preserves project colors across four UI theme formats
 | :---: | :--- | :--- |
 | **CSS** | Color, font, spacing, radius tokens and mode selectors | Existing web styles, after the official theme where used |
 | **QSS** | Qt controls, tables, menus, dialogs and interaction states | Qt application stylesheet |
-| **JSON** | Mode, six colors, control height 44, radii 10 and 16, spacing 4, and font weight 700 | A platform-specific theme adapter |
+| **JSON** | Mode and six resolved colors, plus fixed values for control height 44, radii 10 and 16, spacing 4, and font weight 700 | A platform-specific theme adapter |
 | **Android XML** | Six named color resources | Android build resources |
 
-Format and mode are required. Six optional colors retain the supplied palette; omitted fields use mode defaults.
+Choose an output format and light or dark mode. All six color inputs are optional, and each omitted color uses the default for the chosen mode. RGB values are preserved and written as uppercase HEX.
 
-Light/dark output is generated separately. Applications implement switching and preference persistence.
+Light CSS declares tokens at :root and at the explicit light selectors. Dark CSS declares them at the explicit dark selectors. The application sets the matching dark attribute, since the generated CSS has no system color preference query. QSS writes the selected mode’s colors into the Qt rules, so the application selects which stylesheet to use. Applications implement switching and preference persistence.
 
 ## Revisions
 
@@ -103,7 +103,7 @@ The program performs no networking, authentication, training, ordering or user-f
 
 Saving stdout to a file is the caller's action. **Performance improvement has not been measured.** Engine checks do not establish every consumer application's full functionality, device behavior, installer or deployment status.
 
-Arbitrary user palettes are not guaranteed to meet all contrast requirements.
+The derived accent text color is written to a CSS token and used for selected text in the QSS input controls that take the accent selection background. JSON and Android XML omit this color and the derived interaction colors. Check contrast in the consuming application.
 
 ## Sources and rights
 
